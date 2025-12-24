@@ -1,0 +1,24 @@
+.navbar {
+    background-color: #1f2933;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    color: #ffffff;
+  }
+  
+  .nav-links a {
+    color: #cbd5e1;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .nav-links a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+  }
+  
